@@ -1,0 +1,44 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        { "slug": "haven-ink", "name": "Haven Ink", "color": "#080808" },
+        { "slug": "signal-red", "name": "Signal Red", "color": "#ef2b12" },
+        { "slug": "paper", "name": "Paper", "color": "#f3f0e9" },
+        { "slug": "studio-grey", "name": "Studio Grey", "color": "#a7a39c" },
+        { "slug": "rule", "name": "Rule", "color": "#2b2b2b" }
+      ]
+    },
+    "layout": {
+      "contentSize": "760px",
+      "wideSize": "1320px"
+    },
+    "spacing": {
+      "units": ["px", "rem", "em", "%", "vw", "vh"]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        { "slug": "display", "name": "Display", "fontFamily": "\"Space Grotesk\", Inter, \"Helvetica Neue\", Arial, sans-serif" },
+        { "slug": "body", "name": "Body", "fontFamily": "Inter, \"Helvetica Neue\", Helvetica, Arial, sans-serif" }
+      ]
+    }
+  },
+  "styles": {
+    "color": { "background": "var:preset|color|haven-ink", "text": "var:preset|color|paper" },
+    "elements": {
+      "button": {
+        "border": { "radius": "999px" },
+        "color": { "background": "var:preset|color|signal-red", "text": "var:preset|color|haven-ink" },
+        "typography": { "fontWeight": "700" }
+      },
+      "heading": { "typography": { "fontFamily": "var:preset|font-family|display", "fontWeight": "600", "letterSpacing": "-0.04em", "lineHeight": "1" } },
+      "link": { "color": { "text": "var:preset|color|paper" } }
+    },
+    "typography": { "fontFamily": "var:preset|font-family|body" }
+  }
+}

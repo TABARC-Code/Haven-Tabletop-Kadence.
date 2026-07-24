@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 180" role="img" aria-labelledby="title desc">
+  <title id="title">Haven Tabletop logo placeholder</title>
+  <desc id="desc">A red circular marker beside a temporary wordmark.</desc>
+  <rect width="820" height="180" fill="#080808"/>
+  <circle cx="82" cy="90" r="52" fill="#ef2b12"/>
+  <circle cx="82" cy="90" r="21" fill="#080808"/>
+  <path d="M30 90h104M82 38v104" stroke="#f3f0e9" stroke-width="6"/>
+  <text x="164" y="83" fill="#f3f0e9" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="-2">HAVEN TABLETOP</text>
+  <text x="166" y="126" fill="#a7a39c" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="5">EVENTS CALENDAR · LOGO PLACEHOLDER</text>
+</svg>

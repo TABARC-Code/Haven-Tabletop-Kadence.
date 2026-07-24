@@ -1,0 +1,384 @@
+/*
+Theme Name: Haven Tabletop Events
+Theme URI: https://example.com/haven-tabletop-events/
+Description: Kadence child theme for the Haven Tabletop Events Calendar.
+Author: TABARC-Code
+Template: kadence
+Version: 0.5.0
+Requires at least: 6.3
+Requires PHP: 7.4
+Text Domain: haven-tabletop
+License: GNU General Public License v2 or later
+*/
+
+:root {
+  --haven-ink: #080808;
+  --haven-red: #ef2b12;
+  --haven-red-dark: #a91e0d;
+  --haven-paper: #f3f0e9;
+  --haven-white: #fffdf8;
+  --haven-grey: #a7a39c;
+  --haven-line: #2b2b2b;
+  --haven-radius: 0.65rem;
+  --haven-shadow: 0 1rem 3rem rgb(0 0 0 / 24%);
+}
+
+body {
+  background: var(--haven-ink);
+  color: var(--haven-paper);
+  font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6,
+.site-title {
+  color: inherit;
+  font-family: "Space Grotesk", Inter, "Helvetica Neue", Arial, sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 0.98;
+}
+
+a { color: var(--haven-paper); }
+a:hover, a:focus-visible { color: var(--haven-red); }
+
+:focus-visible {
+  outline: 3px solid var(--haven-red);
+  outline-offset: 4px;
+}
+
+.site-header-row-container-inner,
+.site-footer-row-container-inner {
+  background: var(--haven-ink);
+  color: var(--haven-paper);
+}
+
+.haven-kicker {
+  color: var(--haven-red);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.haven-display {
+  font-size: clamp(3.2rem, 10vw, 9rem);
+  max-width: 12ch;
+  text-wrap: balance;
+}
+
+.haven-hero {
+  background:
+    radial-gradient(circle at 75% 42%, rgb(239 43 18 / 34%), transparent 28rem),
+    linear-gradient(135deg, #080808 25%, #180604 100%);
+  border-bottom: 1px solid var(--haven-line);
+  min-height: min(830px, 88vh);
+  overflow: hidden;
+  position: relative;
+}
+
+.haven-hero::after {
+  border: 1px solid rgb(243 240 233 / 16%);
+  border-radius: 50%;
+  content: "";
+  height: min(42vw, 34rem);
+  position: absolute;
+  right: -8rem;
+  top: 12%;
+  width: min(42vw, 34rem);
+}
+
+.haven-button .wp-block-button__link,
+.wp-block-button.haven-button .wp-block-button__link {
+  background: var(--haven-red);
+  border: 1px solid var(--haven-red);
+  border-radius: 999px;
+  color: var(--haven-ink);
+  font-weight: 750;
+  padding: 0.9rem 1.4rem;
+}
+
+.haven-button.is-style-outline .wp-block-button__link {
+  background: transparent;
+  border-color: var(--haven-paper);
+  color: var(--haven-paper);
+}
+
+.haven-event-card {
+  background: #111;
+  border: 1px solid var(--haven-line);
+  border-radius: var(--haven-radius);
+  box-shadow: var(--haven-shadow);
+  min-height: 100%;
+  overflow: hidden;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  transition: border-color 160ms ease, transform 160ms ease;
+}
+
+.haven-event-card:hover {
+  border-color: var(--haven-red);
+  transform: translateY(-3px);
+}
+
+.haven-event-meta {
+  color: var(--haven-grey);
+  font-size: 0.83rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.haven-index-number {
+  color: var(--haven-red);
+  font-family: "Space Grotesk", Inter, sans-serif;
+  font-size: clamp(3rem, 7vw, 7rem);
+  font-weight: 600;
+  line-height: 0.8;
+}
+
+.haven-rule { border-top: 1px solid var(--haven-line); }
+
+.haven-section {
+  padding: clamp(3.5rem, 8vw, 7rem) clamp(1rem, 4vw, 2rem);
+}
+
+.haven-section--paper {
+  background: var(--haven-paper);
+  color: var(--haven-ink);
+}
+
+.haven-section--paper a { color: var(--haven-ink); }
+.haven-section--paper a:hover,
+.haven-section--paper a:focus-visible { color: var(--haven-red-dark); }
+
+.haven-section--red {
+  background: var(--haven-red);
+  color: var(--haven-ink);
+}
+
+.haven-section--red .haven-kicker { color: var(--haven-ink); }
+
+.haven-section--rule { border-top: 1px solid var(--haven-line); }
+
+.haven-section__intro {
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  line-height: 1.55;
+  max-width: 62ch;
+}
+
+.haven-finder-shell {
+  background: #111;
+  border: 1px solid var(--haven-line);
+  border-radius: var(--haven-radius);
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.haven-audience-card {
+  border: 1px solid currentColor;
+  border-radius: var(--haven-radius);
+  min-height: 100%;
+  padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.haven-text-link {
+  font-weight: 700;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.25em;
+}
+
+.haven-faq .wp-block-details {
+  border-top: 1px solid var(--haven-line);
+  margin: 0;
+  padding: 1.2rem 0;
+}
+
+.haven-faq .wp-block-details:last-child { border-bottom: 1px solid var(--haven-line); }
+.haven-faq summary { cursor: pointer; font-weight: 700; }
+
+.haven-component-fallback {
+  border-left: 3px solid var(--haven-red);
+  color: var(--haven-grey);
+  padding: 0.25rem 0 0.25rem 1rem;
+}
+
+.haven-component-fallback p { margin-top: 0; }
+
+.haven-fallback-link {
+  color: var(--haven-paper);
+  font-weight: 700;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.25em;
+}
+
+/*
+ * Header-advertisement reservation.
+ *
+ * The slot lives after the complete Kadence header, rather than beside the
+ * logo or menu. Its reserved height reduces layout movement while AdSense is
+ * making up its mind. There is no sticky behaviour here on purpose.
+ */
+.haven-header-ad {
+  background: #0d0d0d;
+  border-bottom: 1px solid var(--haven-line);
+  color: var(--haven-grey);
+  display: grid;
+  min-height: 122px;
+  padding: 16px clamp(1rem, 3vw, 2rem);
+  place-items: center;
+  position: relative;
+  width: 100%;
+}
+
+.haven-header-ad__inner {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  min-height: 90px;
+  overflow: hidden;
+  width: min(100%, 970px);
+}
+
+.haven-header-ad__label {
+  font-size: 0.625rem;
+  left: 50%;
+  letter-spacing: 0.1em;
+  position: absolute;
+  text-transform: uppercase;
+  top: 4px;
+  transform: translateX(-50%);
+}
+
+.haven-header-ad .widget,
+.haven-header-ad .widget_block,
+.haven-header-ad .adsbygoogle {
+  margin: 0;
+  max-width: 100%;
+  width: 100%;
+}
+
+.haven-header-ad iframe,
+.haven-header-ad ins {
+  max-width: 100%;
+}
+
+.haven-home-sponsor {
+  align-items: center;
+  background: var(--haven-paper);
+  border-bottom: 1px solid #d5d0c7;
+  color: var(--haven-ink);
+  display: flex;
+  justify-content: center;
+  min-height: 112px;
+  padding: 1rem clamp(1rem, 4vw, 2rem);
+  width: 100%;
+}
+
+.haven-home-sponsor__inner {
+  align-items: center;
+  display: flex;
+  gap: clamp(1rem, 3vw, 2rem);
+  justify-content: center;
+  max-width: 1100px;
+  width: 100%;
+}
+
+.haven-home-sponsor__label {
+  color: #67635d;
+  flex: 0 0 auto;
+  font-size: 0.675rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.haven-home-sponsor__content,
+.haven-home-sponsor__content .widget,
+.haven-home-sponsor__content .widget_block {
+  margin: 0;
+}
+
+.haven-home-sponsor__content img {
+  height: auto;
+  max-height: 64px;
+  max-width: min(260px, 60vw);
+  width: auto;
+}
+
+.haven-home-sponsor a { color: var(--haven-ink); }
+.haven-home-sponsor a:hover,
+.haven-home-sponsor a:focus-visible { color: var(--haven-red-dark); }
+
+.haven-content-ad {
+  background: #0d0d0d;
+  color: var(--haven-grey);
+  display: grid;
+  min-height: 282px;
+  padding: 26px 1rem 16px;
+  place-items: center;
+  position: relative;
+  width: 100%;
+}
+
+.haven-content-ad__inner {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  min-height: 250px;
+  overflow: hidden;
+  width: min(100%, 970px);
+}
+
+.haven-content-ad__label {
+  font-size: 0.625rem;
+  left: 50%;
+  letter-spacing: 0.1em;
+  position: absolute;
+  text-transform: uppercase;
+  top: 8px;
+  transform: translateX(-50%);
+}
+
+.haven-content-ad .widget,
+.haven-content-ad .widget_block,
+.haven-content-ad .adsbygoogle {
+  margin: 0;
+  max-width: 100%;
+  width: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .haven-hero { min-height: auto; }
+  .haven-hero::after { opacity: 0.45; right: -10rem; }
+  .haven-display { font-size: clamp(3.1rem, 18vw, 5.5rem); }
+
+  .haven-header-ad {
+    min-height: 132px;
+    padding: 16px 0;
+  }
+
+  .haven-header-ad__inner {
+    min-height: 100px;
+    width: min(100%, 360px);
+  }
+
+  .haven-home-sponsor__inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .haven-content-ad {
+    min-height: 282px;
+    padding-inline: 0;
+  }
+
+  .haven-content-ad__inner {
+    min-height: 250px;
+    width: min(100%, 360px);
+  }
+}

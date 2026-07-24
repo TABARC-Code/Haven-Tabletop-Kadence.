@@ -1,0 +1,4 @@
+91a899ae77b8b21a3e14c2de69a6e29faf42abc559f335eebed23d85e63f6088  haven-tabletop-kadence-0.5.0.zip
+71d77c7d7d365392ea873dd74ae834921478ba953449ef2682870aac741fd804  haven-tabletop-complete-setup-0.5.0.zip
+2f686a7bfc39261e67ad051ad5d969611888b20af34ec7dd2e2688d491f99e33  kadence.1.5.1.zip
+a8266bfba04e6462a73cbdffe8d76106f92bf8388e262f17733f7f85cb6fba21  kadence-starter-templates.2.3.2.zip
